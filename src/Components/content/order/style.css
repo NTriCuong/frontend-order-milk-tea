@@ -1,0 +1,13 @@
+.order-row{
+    display: flex;
+    justify-content: space-between;
+}
+.order-row > div{
+    font-size: 13px;
+}
+.item-card div{
+    margin: 3px;
+}
+.order-total{
+    font-weight: 700;
+}

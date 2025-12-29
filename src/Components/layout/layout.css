@@ -1,0 +1,25 @@
+.layout{
+  width: 100vw;
+  height: 100vh;
+
+  display: grid;
+  grid-template-columns: 10% 1fr 20%;
+  grid-template-rows: 1fr; /* 1 hàng full chiều cao */
+}
+
+.side-bar{
+  grid-column: 1;
+  height: 100%;
+}
+
+.content{
+  grid-column: 2;
+  height: 100%;
+  border: 1px solid rgb(179, 179, 173);
+}
+
+.order{
+  grid-column: 3;
+  height: 100%;
+
+}
