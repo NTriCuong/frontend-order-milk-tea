@@ -116,7 +116,7 @@ if (Number(branch) === 0) return alert("Vui lòng chọn chi nhánh");
   setBranch(0);
   setStaff("");
   setListStaff([]);
-  dispatch(clearOrder()); // ✅ xoá listItemOrder trong redux
+  dispatch(clearOrder()); //xoá listItemOrder trong redux
 };
 
 

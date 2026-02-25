@@ -5,7 +5,6 @@ import ComponentLayout from "../Components/layout/ComponentLayout";
 function AppRouter() {
   return (
     <Routes>
-      {/* <Route path="/" element={<ComponentLayout children="auth" />} /> */}
       <Route path="/" element={<ComponentLogin/>} /> 
       <Route path="/order" element={<ComponentLayout/>} /> 
 

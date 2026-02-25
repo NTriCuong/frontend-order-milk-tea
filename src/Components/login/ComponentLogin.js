@@ -34,6 +34,7 @@ const Api = async () => {
       console.log("message", message);
     } catch (error) {
       console.error("error", error);
+      alert(error.response.data.message);
     }
   };
 

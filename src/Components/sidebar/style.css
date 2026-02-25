@@ -40,8 +40,8 @@
   margin-top: 2px;
 }
 .side-bar-filter{
-  margin: 0;          /* ❌ đừng margin 50px */
-  padding: 16px;      /* ✅ dùng padding cho đẹp */
+  margin: 0;         
+  padding: 16px;     
 }
 
 .side-bar-item a{
